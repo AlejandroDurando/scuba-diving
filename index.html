@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scuba Diving - Explore the Deep</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <!-- Spline 3D Viewer Script -->
+    <script type="module" src="https://unpkg.com/@splinetool/viewer@1.0.52/build/spline-viewer.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 3D Background -->
+    <div class="spline-container">
+        <spline-viewer url="https://prod.spline.design/svEeDzKex4V5KyQC/scene.splinecode"></spline-viewer>
+    </div>
+
+    <!-- UI Overlay -->
+    <div class="main-content">
+        <!-- Navigation -->
+        <nav class="navbar glass">
+            <div class="logo">
+                <span class="logo-icon">🌊</span>
+                <span class="logo-text">DeepDive</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#courses">Courses</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+
+        <!-- Hero Section -->
+        <section id="home" class="hero section reveal">
+            <div class="hero-content glass-panel">
+                <h1 class="hero-title">Discover the <span class="highlight">Abyss</span></h1>
+                <p class="hero-subtitle">Immerse yourself in a world of silence, beauty, and adventure. Explore the ocean with our world-class scuba diving experiences.</p>
+                <div class="hero-actions">
+                    <a href="#courses" class="btn primary">Start Exploring</a>
+                    <a href="#about" class="btn secondary">Learn More</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about section reveal">
+            <div class="about-grid">
+                <div class="about-text glass-panel">
+                    <h2>Experience true <span class="highlight">freedom</span></h2>
+                    <p>Scuba diving isn't just a sport; it's a transformation. When you slip beneath the surface, gravity fades away, replaced by a profound sense of peace. Our certified instructors guide you through crystal-clear waters, vibrant coral reefs, and breathtaking marine life interactions.</p>
+                    <p>Whether you're taking your first breath underwater or looking to conquer new depths, DeepDive provides the expertise and gear to make every dive unforgettable.</p>
+                    <div class="stats">
+                        <div class="stat-item">
+                            <h3>10+</h3>
+                            <p>Years Experience</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>5000+</h3>
+                            <p>Certified Divers</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>40+</h3>
+                            <p>Dive Sites</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image-placeholder glass-panel">
+                    <!-- We can leave this transparent to let the 3D scene show through prominently -->
+                    <div class="floating-badge">
+                        <span>⭐ Top Rated Dive Center</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Courses Section -->
+        <section id="courses" class="courses section reveal">
+            <div class="section-header glass-panel">
+                <h2>Your Journey <span class="highlight">Begins Here</span></h2>
+                <p>Choose the course that fits your adventure level.</p>
+            </div>
+            
+            <div class="course-cards">
+                <div class="card glass-panel reveal reveal-delay-1">
+                    <div class="card-icon">🐟</div>
+                    <h3>Open Water Diver</h3>
+                    <p>Your first step into the underwater world. Learn the fundamentals and get your global certification to dive up to 18 meters.</p>
+                    <ul class="card-features">
+                        <li>3 Days Training</li>
+                        <li>Pool + Open Water Dives</li>
+                        <li>Full Gear Included</li>
+                    </ul>
+                    <button class="btn primary full-width">Book Now</button>
+                </div>
+
+                <div class="card glass-panel reveal reveal-delay-2 active-course">
+                    <div class="card-icon">🦈</div>
+                    <h3>Advanced Open Water</h3>
+                    <p>Expand your limits. Experience deep diving, night diving, and underwater navigation. Go up to 30 meters deep.</p>
+                    <ul class="card-features">
+                        <li>2 Days Training</li>
+                        <li>5 Specialty Dives</li>
+                        <li>Advanced Certification</li>
+                    </ul>
+                    <button class="btn highlight full-width">Recommended</button>
+                </div>
+
+                <div class="card glass-panel reveal reveal-delay-3">
+                    <div class="card-icon">🐢</div>
+                    <h3>Rescue Diver</h3>
+                    <p>Learn to prevent and manage problems in the water. Build confidence and become a safer diver and buddy.</p>
+                    <ul class="card-features">
+                        <li>3 Days Training</li>
+                        <li>CPR & First Aid</li>
+                        <li>Emergency Scenarios</li>
+                    </ul>
+                    <button class="btn primary full-width">Learn More</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact / Footer -->
+        <footer id="contact" class="footer section glass-panel reveal">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h2>Ready to <span class="highlight">Dive?</span></h2>
+                    <p>Drop us a line and let's plan your next underwater adventure.</p>
+                    <div class="contact-details">
+                        <p>📍 123 Coral Reef Blvd, Ocean City</p>
+                        <p>📧 hello@deepdive.com</p>
+                        <p>📞 +1 (555) 123-DIVE</p>
+                    </div>
+                </div>
+                <div class="footer-form">
+                    <form id="contact-form">
+                        <input type="text" placeholder="Your Name" class="glass-input">
+                        <input type="email" placeholder="Your Email" class="glass-input">
+                        <textarea placeholder="Tell us what you're looking for..." rows="4" class="glass-input"></textarea>
+                        <button type="submit" class="btn primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 DeepDive Scuba. All rights reserved.</p>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
